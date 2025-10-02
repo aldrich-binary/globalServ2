@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function FeaturesSection() {
   return (
-    <section className="relative py-24 overflow-hidden">
+    <section id="nosotros" className="relative py-24 overflow-hidden">
       <div className="container px-4 mx-auto">
         <div className="mb-20 md:max-w-xl text-center mx-auto">
           <span className="inline-block mb-4 text-sm text-green-400 font-medium tracking-tighter">

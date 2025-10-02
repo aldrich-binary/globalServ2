@@ -28,7 +28,7 @@ export default function Navbar() {
                     <a href="#servicios">Servicios</a>
                   </li>
                   <li className="mr-12 text-white font-medium hover:text-opacity-90 tracking-tighter">
-                    <Link href="/about">Nosotros</Link>
+                    <Link href="#nosotros">Nosotros</Link>
                   </li>
                   <li className="mr-12 text-white font-medium hover:text-opacity-90 tracking-tighter">
                     <a href="#testimonios">Testimonios</a>
