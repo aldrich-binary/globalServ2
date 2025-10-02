@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 interface TestimonialCardProps {
   avatar: string;
   name: string;
@@ -20,7 +22,13 @@ export default function TestimonialCard({
       <div className="px-6 py-8 border border-gray-800 rounded-5xl">
         <div className="flex flex-wrap items-center -m-3 mb-3">
           <div className="w-auto p-3">
-            <img src={avatar} alt={name} />
+            <Image
+              src={avatar}
+              alt={name}
+              className="rounded-full"
+              width={50}
+              height={50}
+            />
           </div>
           <div className="w-auto p-3">
             <h2 className="text-2xl text-white">{name}</h2>

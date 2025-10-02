@@ -33,18 +33,15 @@ export default function Navbar() {
                   <li className="mr-12 text-white font-medium hover:text-opacity-90 tracking-tighter">
                     <a href="#testimonios">Testimonios</a>
                   </li>
-                  <li className="text-white font-medium hover:text-opacity-90 tracking-tighter">
-                    <a href="#contacto">Contacto</a>
-                  </li>
                 </ul>
               </div>
               <div className="w-auto hidden lg:block">
                 <div className="inline-block">
                   <Link
                     className="inline-block px-8 py-4 text-white hover:text-black tracking-tighter hover:bg-green-400 border-2 border-white focus:border-green-400 focus:border-opacity-40 hover:border-green-400 focus:ring-4 focus:ring-green-400 focus:ring-opacity-40 rounded-full transition duration-300"
-                    href="/login"
+                    href="/contact"
                   >
-                    Iniciar sesión
+                    Contáctanos
                   </Link>
                 </div>
               </div>

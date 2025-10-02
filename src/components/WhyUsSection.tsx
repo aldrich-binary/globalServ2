@@ -1,4 +1,6 @@
+import { MoveUpRight } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function WhyUsSection() {
   const cards = [
@@ -57,39 +59,15 @@ export default function WhyUsSection() {
                       {card.title}
                     </h3>
                   </a>
-                  <a
+                  <Link
                     className="group inline-flex items-center"
-                    href="#contacto"
+                    href="/contact"
                   >
                     <span className="mr-3.5 text-white font-medium">
-                      Conoce más
+                      Contáctanos
                     </span>
-                    <svg
-                      className="transform group-hover:rotate-90 transition duration-300"
-                      width="13"
-                      height="12"
-                      viewBox="0 0 13 12"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M11.5 0.75L1 11.25"
-                        stroke="white"
-                        strokeWidth="1.43182"
-                        strokeMiterlimit="10"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M11.5 10.3781V0.75H1.87187"
-                        stroke="white"
-                        strokeWidth="1.43182"
-                        strokeMiterlimit="10"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                    </svg>
-                  </a>
+                    <MoveUpRight />
+                  </Link>
                 </div>
               </div>
             </div>

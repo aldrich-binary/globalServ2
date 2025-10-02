@@ -26,6 +26,10 @@ export default function RootLayout({
           href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,300,500&display=swap"
           rel="stylesheet"
         />
+        <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+        />
       </head>
       <body
         className={`${playfair.variable} antialiased bg-black text-white font-body`}

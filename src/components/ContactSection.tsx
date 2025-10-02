@@ -1,0 +1,211 @@
+export const ContactSection = () => {
+  return (
+    <section id="contacto" className="relative py-24 overflow-hidden">
+      <div className="container px-4 mx-auto">
+        <div className="mb-20 md:max-w-xl text-center mx-auto">
+          <span className="animate__animated animate__fadeInUp animate__delay-1s inline-block mb-4 text-sm text-green-400 font-medium tracking-tighter">
+            Contáctanos
+          </span>
+          <h2 className="animate__animated animate__fadeInUp font-heading mb-6 text-7xl lg:text-8xl text-white tracking-tighter-xl">
+            Estamos Aquí para Ayudarte
+          </h2>
+          <p className="text-gray-300 animate__animated animate__fadeInUp animate__delay-1s">
+            Completa el formulario y nuestro equipo se pondrá en contacto
+            contigo a la brevedad posible.
+          </p>
+        </div>
+
+        <div className="animate__animated animate__fadeInUp animate__delay-1s relative max-w-6xl mx-auto bg-gradient-radial-dark overflow-hidden border border-gray-900 border-opacity-30 rounded-5xl">
+          <div className="md:flex">
+            {/* Sidebar izquierdo */}
+            <div className="md:w-1/3 p-10 border-r border-gray-900 border-opacity-30">
+              <div className="mb-10">
+                <h3 className="font-heading text-4xl text-white tracking-tighter mb-6">
+                  ¿Por qué contactarnos?
+                </h3>
+                <ul className="space-y-6">
+                  <li className="flex items-start">
+                    <svg
+                      className="h-6 w-6 text-green-400 mr-3 flex-shrink-0 mt-1"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                    <span className="text-white text-opacity-60 tracking-tighter">
+                      Asesoría especializada de expertos
+                    </span>
+                  </li>
+                  <li className="flex items-start">
+                    <svg
+                      className="h-6 w-6 text-green-400 mr-3 flex-shrink-0 mt-1"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                    <span className="text-white text-opacity-60 tracking-tighter">
+                      Recomendaciones personalizadas
+                    </span>
+                  </li>
+                  <li className="flex items-start">
+                    <svg
+                      className="h-6 w-6 text-green-400 mr-3 flex-shrink-0 mt-1"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                    <span className="text-white text-opacity-60 tracking-tighter">
+                      Respuesta rápida a consultas
+                    </span>
+                  </li>
+                  <li className="flex items-start">
+                    <svg
+                      className="h-6 w-6 text-green-400 mr-3 flex-shrink-0 mt-1"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                    <span className="text-white text-opacity-60 tracking-tighter">
+                      Soluciones integrales
+                    </span>
+                  </li>
+                </ul>
+              </div>
+
+              <div className="pt-10 border-t border-gray-900 border-opacity-30">
+                <h4 className="text-white font-medium tracking-tighter mb-3">
+                  ¿Necesitas asistencia inmediata?
+                </h4>
+                <p className="text-green-400 text-lg font-medium tracking-tighter mb-2">
+                  +52 (xxx) xxx-xxxx
+                </p>
+                <p className="text-sm text-white text-opacity-60 tracking-tighter">
+                  Lunes a Viernes, 9:00 AM - 6:00 PM
+                </p>
+              </div>
+            </div>
+
+            {/* Formulario */}
+            <div className="md:w-2/3 p-10">
+              <form className="space-y-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div>
+                    <label className="block text-sm font-medium text-white tracking-tighter mb-2">
+                      Nombre Completo
+                    </label>
+                    <input
+                      type="text"
+                      name="fullName"
+                      placeholder="Juan Pérez"
+                      className="w-full px-4 py-3 bg-black bg-opacity-50 border border-gray-900 border-opacity-30 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-transparent transition duration-300"
+                      required
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-sm font-medium text-white tracking-tighter mb-2">
+                      Correo Electrónico
+                    </label>
+                    <input
+                      type="email"
+                      name="email"
+                      placeholder="juan@ejemplo.com"
+                      className="w-full px-4 py-3 bg-black bg-opacity-50 border border-gray-900 border-opacity-30 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-transparent transition duration-300"
+                      required
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-sm font-medium text-white tracking-tighter mb-2">
+                      Número de Teléfono
+                    </label>
+                    <input
+                      type="tel"
+                      name="phone"
+                      placeholder="+52 (xxx) xxx-xxxx"
+                      className="w-full px-4 py-3 bg-black bg-opacity-50 border border-gray-900 border-opacity-30 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-transparent transition duration-300"
+                      required
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-sm font-medium text-white tracking-tighter mb-2">
+                      Servicio de Interés
+                    </label>
+                    <select
+                      name="service"
+                      className="w-full px-4 py-3 bg-black bg-opacity-50 border border-gray-900 border-opacity-30 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-transparent transition duration-300"
+                      required
+                    >
+                      <option value="">Selecciona un servicio</option>
+                      <option value="consultoria-legal">
+                        Consultoría Legal
+                      </option>
+                      <option value="consultoria-financiera">
+                        Consultoría Financiera
+                      </option>
+                      <option value="auditoria">Auditoría</option>
+                      <option value="transicion-gubernamental">
+                        Transición Gubernamental
+                      </option>
+                      <option value="otro">Otro</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-sm font-medium text-white tracking-tighter mb-2">
+                    Mensaje
+                  </label>
+                  <textarea
+                    name="message"
+                    rows={5}
+                    placeholder="Cuéntanos cómo podemos ayudarte..."
+                    className="w-full px-4 py-3 bg-black bg-opacity-50 border border-gray-900 border-opacity-30 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-transparent transition duration-300 resize-none"
+                    required
+                  ></textarea>
+                </div>
+
+                <div>
+                  <button
+                    type="submit"
+                    className="w-full px-8 py-4 font-medium tracking-tighter bg-green-400 hover:bg-green-500 text-black focus:ring-4 focus:ring-green-500 focus:ring-opacity-40 rounded-full transition duration-300"
+                  >
+                    Enviar Mensaje
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};

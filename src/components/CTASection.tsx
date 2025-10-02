@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function CTASection() {
   return (
     <section id="contacto" className="py-12">
@@ -16,18 +18,18 @@ export default function CTASection() {
               profesionales.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
-              <a
+              <Link
                 className="inline-block px-8 py-4 tracking-tighter bg-green-400 hover:bg-green-500 text-black font-semibold focus:ring-4 focus:ring-green-500 focus:ring-opacity-40 rounded-full transition duration-300"
-                href="tel:+525555555555"
+                href="/contact"
               >
                 Llamar Ahora
-              </a>
-              <a
+              </Link>
+              <Link
                 className="inline-block px-8 py-4 tracking-tighter text-white hover:text-black hover:bg-white border-2 border-white focus:ring-4 focus:ring-white focus:ring-opacity-40 rounded-full transition duration-300"
                 href="mailto:contacto@globalserv.com"
               >
                 Enviar Email
-              </a>
+              </Link>
             </div>
           </div>
         </div>
