@@ -1,0 +1,70 @@
+"use client";
+
+import { useState } from "react";
+import Image from "next/image";
+
+export default function BillingSection() {
+  const [active, setActive] = useState("transicion");
+
+  const tabs = [
+    { id: "transicion", label: "Transición Gubernamental" },
+    { id: "proyectos", label: "Proyectos Estratégicos" },
+    { id: "legal", label: "Asesoría Legal" },
+    { id: "auditoria", label: "Auditoría" },
+    { id: "financiero", label: "Servicios Financieros" },
+  ];
+
+  const images: Record<string, string> = {
+    transicion:
+      "https://images.unsplash.com/photo-1541872703-74c5e44368f9?q=80&w=2067&auto=format&fit=crop",
+    proyectos:
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop",
+    legal:
+      "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=2070&auto=format&fit=crop",
+    auditoria:
+      "https://images.unsplash.com/photo-1554224311-beee460201f9?q=80&w=2011&auto=format&fit=crop",
+    financiero:
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop",
+  };
+
+  return (
+    <section className="relative py-24 overflow-hidden">
+      <div className="container px-4 mx-auto">
+        <div className="mb-12 md:max-w-4xl text-center mx-auto">
+          <span className="inline-block mb-4 text-sm text-green-400 font-medium tracking-tighter">
+            Áreas de Especialización
+          </span>
+          <h2 className="font-heading text-7xl lg:text-8xl text-white tracking-tighter-xl">
+            Servicios Integrales para el Sector Público y Privado
+          </h2>
+        </div>
+        <ul className="mb-20 flex flex-wrap justify-center gap-2">
+          {tabs.map((tab) => (
+            <li key={tab.id}>
+              <button
+                onClick={() => setActive(tab.id)}
+                className={`inline-block px-5 py-5 font-medium tracking-tighter border rounded-full transition duration-200 ${
+                  active === tab.id
+                    ? "text-green-400 border-green-400"
+                    : "text-gray-300 border-transparent hover:border-gray-700"
+                }`}
+              >
+                {tab.label}
+              </button>
+            </li>
+          ))}
+        </ul>
+        {Object.entries(images).map(([key, src]) => (
+          <Image
+            key={key}
+            className={`${active !== key ? "hidden" : ""} mx-auto rounded-xl`}
+            src={src}
+            alt={tabs.find((t) => t.id === key)?.label || ""}
+            width={1200}
+            height={600}
+          />
+        ))}
+      </div>
+    </section>
+  );
+}

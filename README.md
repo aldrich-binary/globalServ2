@@ -1,36 +1,142 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Global Serv VJ, S.C. - Sitio Web Corporativo
 
-## Getting Started
+Sitio web oficial de Global Serv VJ, S.C., despacho boutique especializado en consultoría, analítica y servicios legales.
 
-First, run the development server:
+## 🏢 Acerca de Global Serv
+
+Global Serv VJ, S.C. es una firma especializada establecida desde 2016 que integra estratégicamente las Ciencias Sociales (Derecho, Economía y Política) para ofrecer soluciones integrales al sector público y privado.
+
+### Servicios Principales
+
+- **Transición Gubernamental**: Gestión experta de procesos de transición estatal y municipal
+- **Proyectos Estratégicos**: Reestructuración y financiamiento de proyectos PPS y APP
+- **Asesoría Legal**: Derecho administrativo, constitucional y litigio profesional
+- **Auditoría**: Auditoría legal a fideicomisos y recursos públicos
+- **Servicios Financieros**: Consultoría financiera especializada
+
+## 🚀 Tecnologías
+
+- **Framework**: Next.js 15 (App Router)
+- **Lenguaje**: TypeScript
+- **Estilos**: Tailwind CSS
+- **Fuentes**: Playfair Display, Clash Grotesk
+- **Imágenes**: Next.js Image Optimization + Unsplash
+
+## 📦 Instalación
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
+# Clonar el repositorio
+git clone [URL_DEL_REPO]
+
+# Instalar dependencias
+bun install
+# o
+npm install
+
+# Ejecutar en desarrollo
 bun dev
+# o
+npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abrir [http://localhost:3000](http://localhost:3000) en el navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎨 Estructura del Proyecto
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/
+│   ├── layout.tsx          # Layout principal con metadata
+│   ├── page.tsx            # Página principal
+│   └── globals.css         # Estilos globales
+└── components/
+    ├── TopBanner.tsx       # Banner superior
+    ├── Navbar.tsx          # Navegación responsive
+    ├── HeroSection.tsx     # Sección hero
+    ├── WhyUsSection.tsx    # Por qué Global Serv
+    ├── FeaturesSection.tsx # Características
+    ├── SecureAccessSection.tsx  # Servicios
+    ├── TestimonialCard.tsx      # Tarjeta de testimonio
+    ├── TestimonialsSection.tsx  # Sección de testimonios
+    ├── BillingSection.tsx       # Áreas de especialización
+    ├── CTASection.tsx           # Llamada a la acción
+    └── Footer.tsx               # Footer
+```
 
-## Learn More
+## 🎯 Características
 
-To learn more about Next.js, take a look at the following resources:
+- ✅ **Responsive Design**: Adaptado para móvil, tablet y desktop
+- ✅ **Optimización de Imágenes**: Uso de Next.js Image para carga optimizada
+- ✅ **SEO Optimizado**: Metadata configurada para motores de búsqueda
+- ✅ **Navegación Suave**: Scroll suave a secciones con anclas
+- ✅ **Interactividad**: Componentes con estado (menú móvil, tabs, etc.)
+- ✅ **Accesibilidad**: Estructura semántica HTML
+- ✅ **Performance**: Optimizado para Core Web Vitals
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🖼️ Imágenes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Todas las imágenes provienen de Unsplash y están relacionadas con:
 
-## Deploy on Vercel
+- Derecho y justicia
+- Equipos de trabajo profesionales
+- Oficinas corporativas
+- Documentos legales
+- Gobierno y administración pública
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📝 Personalización
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Cambiar Contenido
+
+Edita los componentes en `src/components/` para modificar:
+
+- Textos
+- Imágenes (URLs de Unsplash)
+- Enlaces
+- Información de contacto
+
+### Cambiar Colores
+
+Modifica `src/app/globals.css` para ajustar:
+
+- Colores primarios (verde actual)
+- Gradientes
+- Fondos
+- Bordes
+
+### Cambiar Fuentes
+
+Edita `src/app/layout.tsx` para cambiar las fuentes de Google Fonts.
+
+## 📞 Información de Contacto (Actualizar)
+
+- **Email**: contacto@globalserv.com
+- **Teléfono**: +52 55 5555 5555
+- **Dirección**: [Por definir]
+
+## 🔧 Scripts Disponibles
+
+```bash
+# Desarrollo
+bun dev
+
+# Build de producción
+bun build
+
+# Iniciar servidor de producción
+bun start
+
+# Linter
+bun lint
+```
+
+## 📄 Licencia
+
+© 2024 Global Serv VJ, S.C. Todos los derechos reservados.
+
+## 🤝 Contribuciones
+
+Para contribuir al proyecto, contactar con el equipo de desarrollo.
+
+---
+
+**Desarrollado con** ❤️ **para Global Serv VJ, S.C.**
