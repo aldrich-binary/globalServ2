@@ -88,16 +88,19 @@ export default function TestimonialsSection() {
   };
 
   return (
-    <section id="testimonios" className="relative py-24 overflow-hidden">
+    <section
+      id="testimonios"
+      className="relative py-16 md:py-24 overflow-hidden"
+    >
       <div className="container px-4 mx-auto">
         <div className="text-center">
-          <span className="inline-block mb-4 text-sm text-green-400 font-medium tracking-tighter">
+          <span className="inline-block mb-3 md:mb-4 text-sm text-green-400 font-medium tracking-tight">
             Casos de Éxito
           </span>
-          <h2 className="font-heading mb-6 text-7xl lg:text-8xl text-white tracking-8xl md:max-w-md mx-auto">
+          <h2 className="font-heading mb-4 md:mb-6 text-4xl md:text-5xl lg:text-6xl text-white tracking-tight md:max-w-md mx-auto">
             Confianza y Resultados
           </h2>
-          <p className="mb-20 text-gray-300 md:max-w-md mx-auto">
+          <p className="mb-12 md:mb-20 text-sm md:text-base text-gray-300 md:max-w-md mx-auto">
             Testimonios de funcionarios y empresarios que han confiado en Global
             Serv VJ, S.C.
           </p>
@@ -136,11 +139,11 @@ export default function TestimonialsSection() {
       <div
         className={`${
           showContent ? "hidden" : ""
-        } absolute bottom-0 left-0 z-10 py-32 lg:py-64 flex items-center justify-center w-full bg-gradient-radial-darker3`}
+        } absolute bottom-0 left-0 z-10 py-24 md:py-32 lg:py-48 flex items-center justify-center w-full bg-gradient-radial-darker3`}
       >
         <button
           onClick={() => setShowContent(true)}
-          className="inline-block px-8 py-4 font-medium tracking-tighter bg-green-400 hover:bg-green-500 text-black focus:ring-4 focus:ring-green-500 focus:ring-opacity-40 rounded-full transition duration-300"
+          className="inline-block px-6 md:px-8 py-3 md:py-4 text-sm md:text-base font-semibold tracking-tight bg-green-400 hover:bg-green-500 text-black focus:ring-2 focus:ring-green-500 focus:ring-opacity-40 rounded-full transition duration-200"
         >
           Ver más testimonios
         </button>

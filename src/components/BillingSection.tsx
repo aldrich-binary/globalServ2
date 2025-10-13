@@ -28,22 +28,22 @@ export default function BillingSection() {
   };
 
   return (
-    <section className="relative py-24 overflow-hidden">
+    <section className="relative py-16 md:py-24 overflow-hidden">
       <div className="container px-4 mx-auto">
-        <div className="mb-12 md:max-w-4xl text-center mx-auto">
-          <span className="inline-block mb-4 text-sm text-green-400 font-medium tracking-tighter">
+        <div className="mb-8 md:mb-12 md:max-w-4xl text-center mx-auto">
+          <span className="inline-block mb-3 md:mb-4 text-sm text-green-400 font-medium tracking-tight">
             Áreas de Especialización
           </span>
-          <h2 className="font-heading text-7xl lg:text-8xl text-white tracking-tighter-xl">
+          <h2 className="font-heading text-3xl md:text-5xl lg:text-6xl xl:text-7xl text-white tracking-tight">
             Servicios Integrales para el Sector Público y Privado
           </h2>
         </div>
-        <ul className="mb-20 flex flex-wrap justify-center gap-2">
+        <ul className="mb-8 md:mb-16 flex flex-wrap justify-center gap-2 md:gap-3">
           {tabs.map((tab) => (
             <li key={tab.id}>
               <button
                 onClick={() => setActive(tab.id)}
-                className={`inline-block px-5 py-5 font-medium tracking-tighter border rounded-full transition duration-200 ${
+                className={`inline-block px-4 md:px-5 py-2.5 md:py-3 text-sm md:text-base font-medium tracking-tight border rounded-full transition duration-200 ${
                   active === tab.id
                     ? "text-green-400 border-green-400"
                     : "text-gray-300 border-transparent hover:border-gray-700"
@@ -57,7 +57,9 @@ export default function BillingSection() {
         {Object.entries(images).map(([key, src]) => (
           <Image
             key={key}
-            className={`${active !== key ? "hidden" : ""} mx-auto rounded-xl`}
+            className={`${
+              active !== key ? "hidden" : ""
+            } mx-auto rounded-xl w-full h-auto`}
             src={src}
             alt={tabs.find((t) => t.id === key)?.label || ""}
             width={1200}
