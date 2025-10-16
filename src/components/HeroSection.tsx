@@ -6,10 +6,11 @@ export default function HeroSection() {
       <div className="relative z-10 container px-4 mx-auto">
         <div className="relative mb-12 md:mb-20 text-center md:max-w-4xl mx-auto">
           <span className="inline-block mb-3 md:mb-4 text-sm text-green-400 font-medium tracking-tight">
-            Consultoría Legal y Financiera
+            Despacho Boutique Especializado
           </span>
           <h1 className="font-heading mb-6 md:mb-10 text-4xl md:text-6xl lg:text-7xl xl:text-8xl text-white tracking-tight">
-            Soluciones Estratégicas para el Sector Público y Privado
+            Consultoría Integral en Ciencias Sociales para el Desarrollo
+            Nacional
           </h1>
           <a
             className="inline-block px-6 md:px-8 py-3 md:py-4 text-sm md:text-base tracking-tight bg-green-400 hover:bg-green-500 text-black font-semibold focus:ring-2 focus:ring-green-500 focus:ring-opacity-40 rounded-full transition duration-200"

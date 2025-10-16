@@ -2,12 +2,12 @@ import Image from "next/image";
 
 export default function FeaturesSection() {
   const areas = [
-    "Derecho",
-    "Economía",
-    "Política",
-    "Auditoría",
-    "Finanzas",
-    "Gobierno",
+    "Derecho Administrativo",
+    "Derecho Constitucional",
+    "Economía Pública",
+    "Política Gubernamental",
+    "Auditoría Legal",
+    "Transición Gubernamental",
   ];
 
   return (
@@ -15,10 +15,10 @@ export default function FeaturesSection() {
       <div className="container px-4 mx-auto">
         <div className="mb-12 md:mb-20 md:max-w-xl text-center mx-auto">
           <span className="inline-block mb-3 md:mb-4 text-sm text-green-400 font-medium tracking-tight">
-            Servicios Integrales
+            Especialización Integral
           </span>
           <h2 className="font-heading text-4xl md:text-6xl lg:text-7xl text-white tracking-tight">
-            Nuestras Áreas
+            Nuestras Áreas de Especialización
           </h2>
         </div>
         <div className="relative mb-8 md:mb-10 py-12 md:py-20 px-6 md:px-16 bg-gradient-radial-dark overflow-hidden border border-gray-900 border-opacity-30 rounded-3xl md:rounded-5xl">
@@ -27,12 +27,13 @@ export default function FeaturesSection() {
               <div className="w-full md:w-1/2 p-4 md:p-8">
                 <div className="max-w-md mx-auto text-center md:text-left">
                   <h2 className="mb-4 md:mb-6 text-3xl md:text-5xl lg:text-6xl text-white tracking-tight">
-                    Equipo Multidisciplinario
+                    Profesionistas Asociados
                   </h2>
                   <p className="text-white/70 text-sm md:text-base">
-                    Contadores, administradores, abogados e ingenieros
-                    trabajando en conjunto para ofrecer soluciones integrales
-                    adaptadas a las necesidades del sector público y privado.
+                    Contamos con un equipo de contadores, administradores,
+                    abogados e ingenieros que colaboran con la firma, algunos de
+                    manera permanente y otros se integran de manera
+                    independiente a equipos de trabajo según los compromisos.
                   </p>
                 </div>
               </div>
@@ -59,12 +60,13 @@ export default function FeaturesSection() {
             />
             <div className="relative z-10 max-w-sm text-center mx-auto">
               <h2 className="mb-4 md:mb-6 text-2xl md:text-4xl lg:text-5xl text-white tracking-tight">
-                Consultoría Especializada
+                Alianzas y Especialización
               </h2>
               <p className="text-white/70 text-sm md:text-base">
-                Asesoría en derecho administrativo, constitucional, contabilidad
-                y auditorías. Experiencia profunda en el marco normativo de la
-                administración pública.
+                Nos asociamos con despachos líderes en México con experiencia en
+                sectores estratégicos, particularmente en desarrollo del Derecho
+                Administrativo y Constitucional, Contabilidad, Auditorías,
+                Administración, Finanzas y asesoría en actividades comerciales.
               </p>
             </div>
           </div>
@@ -84,12 +86,13 @@ export default function FeaturesSection() {
             </div>
             <div className="relative z-10 max-w-sm text-center mx-auto">
               <h2 className="mb-4 md:mb-6 text-2xl md:text-4xl lg:text-5xl text-white tracking-tight">
-                Ciencias Integradas
+                Ciencias Sociales Integradas
               </h2>
               <p className="text-white/70 text-sm md:text-base">
-                Integramos estratégicamente Derecho, Economía y Política para
-                ofrecer un valor diferenciado más allá de los servicios
-                tradicionales.
+                Surgimos para asesorar, asistir y colaborar de forma integral en
+                servicios contables, financieros, administrativos, fiscales,
+                legales, económicos y políticos en áreas estratégicas y
+                prioritarias para el desarrollo del país.
               </p>
             </div>
           </div>

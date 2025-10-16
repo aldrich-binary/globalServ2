@@ -4,19 +4,22 @@ export default function WhyUsSection() {
   const cards = [
     {
       label: "Transición Gubernamental",
-      title: "Gestión experta de procesos de transición estatal y municipal",
+      title:
+        "Capacitación y metodologías para procesos de entrega-recepción en gobiernos estatales y municipales",
       image:
         "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=2070&auto=format&fit=crop",
     },
     {
-      label: "Proyectos Estratégicos",
-      title: "Reestructuración y financiamiento de proyectos PPS y APP",
+      label: "Consultoría Gubernamental",
+      title:
+        "Asesoría especializada en diseño institucional y análisis de transiciones políticas",
       image:
         "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2070&auto=format&fit=crop",
     },
     {
-      label: "Asesoría Legal",
-      title: "Derecho administrativo, constitucional y litigio profesional",
+      label: "Auditoría Legal",
+      title:
+        "Auditoría legal a fideicomisos y recursos públicos con diagnóstico situacional integral",
       image:
         "https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=2070&auto=format&fit=crop",
     },
@@ -27,14 +30,16 @@ export default function WhyUsSection() {
       <div className="container px-4 mx-auto">
         <div className="text-center">
           <span className="inline-block mb-3 md:mb-4 text-sm text-green-400 font-medium tracking-tight">
-            Por qué Global Serv
+            Por qué Global Serv VJ, S.C.
           </span>
           <h2 className="font-heading mb-4 md:mb-6 text-4xl md:text-5xl lg:text-6xl text-white tracking-tight md:max-w-md mx-auto">
-            Experiencia desde 2016
+            Valor Diferenciado en Ciencias Sociales
           </h2>
           <p className="mb-12 md:mb-20 text-sm md:text-base text-gray-300 md:max-w-md mx-auto">
-            Despacho boutique especializado en integrar Derecho, Economía y
-            Política para ofrecer soluciones estratégicas
+            Despacho boutique que encuentra su valor diferenciado en la
+            funcionalidad de las Ciencias Sociales (Derecho-Economía-Política),
+            a diferencia de un despacho contable, financiero y de abogados
+            tradicional
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">

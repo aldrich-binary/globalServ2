@@ -9,9 +9,9 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Global Serv VJ, S.C. - Consultoría Legal y Financiera",
+  title: "Global Serv VJ, S.C. - Consultoría Integral en Ciencias Sociales",
   description:
-    "Despacho boutique especializado en consultoría, analítica y servicios legales desde 2016. Expertos en transición gubernamental, proyectos estratégicos y asesoría legal.",
+    "Despacho boutique especializado en servicios contables, financieros, administrativos, fiscales, legales, económicos y políticos. Expertos en transición gubernamental y consultoría gubernamental desde 2016.",
 };
 
 export default function RootLayout({

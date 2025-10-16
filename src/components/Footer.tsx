@@ -11,9 +11,12 @@ export default function Footer() {
                   Global Serv VJ, S.C.
                 </h3>
                 <p className="text-sm md:text-base text-gray-500">
-                  Despacho boutique especializado en consultoría, analítica y
-                  servicios legales desde 2016. Integrando Derecho, Economía y
-                  Política para soluciones estratégicas.
+                  Despacho boutique que encuentra su valor diferenciado en la
+                  funcionalidad de las Ciencias Sociales
+                  (Derecho-Economía-Política). Surgimos para asesorar, asistir y
+                  colaborar de forma integral en servicios contables,
+                  financieros, administrativos, fiscales, legales, económicos y
+                  políticos.
                 </p>
               </div>
             </div>
@@ -35,7 +38,7 @@ export default function Footer() {
                     className="inline-block text-sm md:text-base font-medium text-gray-500 hover:text-black transition-colors"
                     href="#servicios"
                   >
-                    Proyectos Estratégicos
+                    Consultoría Gubernamental
                   </a>
                 </li>
                 <li>
@@ -43,7 +46,7 @@ export default function Footer() {
                     className="inline-block text-sm md:text-base font-medium text-gray-500 hover:text-black transition-colors"
                     href="#servicios"
                   >
-                    Asesoría Legal
+                    Auditoría Legal
                   </a>
                 </li>
                 <li>
@@ -51,7 +54,7 @@ export default function Footer() {
                     className="inline-block text-sm md:text-base font-medium text-gray-500 hover:text-black transition-colors"
                     href="#servicios"
                   >
-                    Auditoría
+                    Políticas Públicas
                   </a>
                 </li>
               </ul>
@@ -108,7 +111,7 @@ export default function Footer() {
                 </a>
                 <a
                   className="flex items-center gap-3 py-3 md:py-4 px-5 md:px-6 bg-white rounded-full hover:shadow-md transition-shadow"
-                  href="mailto:contacto@globalserv.com"
+                  href="mailto:contacto@globalservvj.com"
                 >
                   <svg
                     className="w-5 h-5 flex-shrink-0"

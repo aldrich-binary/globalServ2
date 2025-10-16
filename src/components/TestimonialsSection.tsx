@@ -11,16 +11,16 @@ export default function TestimonialsSection() {
       {
         avatar: "https://i.pravatar.cc/150?img=12",
         name: "Lic. María González",
-        username: "Gobierno Municipal",
+        username: "Gobierno Estatal de Puebla",
         content:
-          "Global Serv nos acompañó en todo el proceso de transición gubernamental. Su experiencia y profesionalismo fueron fundamentales para cumplir con todos los requisitos normativos.",
+          "Global Serv nos acompañó en todo el proceso de transición gubernamental. Su metodología para garantizar el cumplimiento de requisitos normativos en las actas de entrega-recepción fue fundamental.",
       },
       {
         avatar: "https://i.pravatar.cc/150?img=33",
         name: "Dr. Carlos Ramírez",
-        username: "Secretaría Estatal",
+        username: "Gobierno Estatal de Tamaulipas",
         content:
-          "La asesoría legal que recibimos fue excepcional. El equipo multidisciplinario de Global Serv entendió perfectamente nuestras necesidades.",
+          "La asesoría en diseño institucional y análisis de información de transición fue excepcional. El equipo multidisciplinario de Global Serv entendió perfectamente nuestras necesidades.",
       },
       {
         avatar: "https://i.pravatar.cc/150?img=14",
@@ -95,14 +95,15 @@ export default function TestimonialsSection() {
       <div className="container px-4 mx-auto">
         <div className="text-center">
           <span className="inline-block mb-3 md:mb-4 text-sm text-green-400 font-medium tracking-tight">
-            Casos de Éxito
+            Principales Clientes
           </span>
           <h2 className="font-heading mb-4 md:mb-6 text-4xl md:text-5xl lg:text-6xl text-white tracking-tight md:max-w-md mx-auto">
-            Confianza y Resultados
+            Gobiernos Estatales
           </h2>
           <p className="mb-12 md:mb-20 text-sm md:text-base text-gray-300 md:max-w-md mx-auto">
-            Testimonios de funcionarios y empresarios que han confiado en Global
-            Serv VJ, S.C.
+            Hemos trabajado con los gobiernos estatales de Puebla y Tamaulipas,
+            en diversas secretarías de estas administraciones en los últimos
+            cinco años.
           </p>
         </div>
         <div className="flex flex-wrap -m-3">

@@ -2,17 +2,17 @@
 
 Sitio web oficial de Global Serv VJ, S.C., despacho boutique especializado en consultoría, analítica y servicios legales.
 
-## 🏢 Acerca de Global Serv
+## 🏢 Acerca de Global Serv VJ, S.C.
 
-Global Serv VJ, S.C. es una firma especializada establecida desde 2016 que integra estratégicamente las Ciencias Sociales (Derecho, Economía y Política) para ofrecer soluciones integrales al sector público y privado.
+Global Serv VJ, S.C. es un despacho boutique que encuentra su valor diferenciado en la funcionalidad de las Ciencias Sociales (Derecho-Economía-Política). Surgimos para asesorar, asistir y colaborar de forma integral en servicios contables, financieros, administrativos, fiscales, legales, económicos y políticos en áreas estratégicas y prioritarias para el desarrollo del país.
 
 ### Servicios Principales
 
-- **Transición Gubernamental**: Gestión experta de procesos de transición estatal y municipal
-- **Proyectos Estratégicos**: Reestructuración y financiamiento de proyectos PPS y APP
+- **Transición Gubernamental**: Capacitación y metodologías para procesos de entrega-recepción en gobiernos estatales y municipales
+- **Consultoría Gubernamental**: Asesoría especializada en diseño institucional y análisis de transiciones políticas
+- **Auditoría Legal**: Auditoría legal a fideicomisos y recursos públicos con diagnóstico situacional integral
 - **Asesoría Legal**: Derecho administrativo, constitucional y litigio profesional
-- **Auditoría**: Auditoría legal a fideicomisos y recursos públicos
-- **Servicios Financieros**: Consultoría financiera especializada
+- **Políticas Públicas**: Consultoría en diagnóstico y evaluación de políticas públicas
 
 ## 🚀 Tecnologías
 
@@ -59,6 +59,7 @@ src/
     ├── TestimonialCard.tsx      # Tarjeta de testimonio
     ├── TestimonialsSection.tsx  # Sección de testimonios
     ├── BillingSection.tsx       # Áreas de especialización
+    ├── ResponsibilitySection.tsx # Responsabilidad social
     ├── CTASection.tsx           # Llamada a la acción
     └── Footer.tsx               # Footer
 ```
@@ -107,11 +108,11 @@ Modifica `src/app/globals.css` para ajustar:
 
 Edita `src/app/layout.tsx` para cambiar las fuentes de Google Fonts.
 
-## 📞 Información de Contacto (Actualizar)
+## 📞 Información de Contacto
 
-- **Email**: contacto@globalserv.com
-- **Teléfono**: +52 55 5555 5555
-- **Dirección**: [Por definir]
+- **Email**: contacto@globalservvj.com
+- **Dirección**: Av. Prado Bur 146, Col. Lomas de Chapuline, C.P. 11000, Ciudad de México
+- **Representante Legal**: C.P. GUALBERTO ANTONIO VILCHIS PEREZ
 
 ## 🔧 Scripts Disponibles
 

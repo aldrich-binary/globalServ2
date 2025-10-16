@@ -103,14 +103,11 @@ export const ContactSection = () => {
                 <h4 className="text-white font-semibold tracking-tight mb-2 md:mb-3">
                   ¿Necesitas asistencia inmediata?
                 </h4>
-                <a
-                  href="tel:+525555555555"
-                  className="block text-green-400 text-base md:text-lg font-medium tracking-tight mb-2 hover:text-green-300 transition-colors"
-                >
-                  +52 (555) 555-5555
-                </a>
+                <p className="text-green-400 text-base md:text-lg font-medium tracking-tight mb-2">
+                  Av. Prado Bur 146, Col. Lomas de Chapuline
+                </p>
                 <p className="text-xs md:text-sm text-white/60 tracking-tight">
-                  Lunes a Viernes, 9:00 AM - 6:00 PM
+                  C.P. 11000, Ciudad de México
                 </p>
               </div>
             </div>
@@ -168,15 +165,16 @@ export const ContactSection = () => {
                       required
                     >
                       <option value="">Selecciona un servicio</option>
-                      <option value="consultoria-legal">
-                        Consultoría Legal
-                      </option>
-                      <option value="consultoria-financiera">
-                        Consultoría Financiera
-                      </option>
-                      <option value="auditoria">Auditoría</option>
                       <option value="transicion-gubernamental">
                         Transición Gubernamental
+                      </option>
+                      <option value="consultoria-gubernamental">
+                        Consultoría Gubernamental
+                      </option>
+                      <option value="auditoria-legal">Auditoría Legal</option>
+                      <option value="asesoria-legal">Asesoría Legal</option>
+                      <option value="politicas-publicas">
+                        Políticas Públicas
                       </option>
                       <option value="otro">Otro</option>
                     </select>

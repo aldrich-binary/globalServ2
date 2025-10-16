@@ -2,10 +2,10 @@ import Image from "next/image";
 
 export default function SecureAccessSection() {
   const features = [
-    "Capacitación de servidores públicos en transiciones gubernamentales",
-    "Diagnóstico situacional y deslinde de responsabilidades",
-    "Auditoría legal a fideicomisos y recursos públicos",
-    "Estructuración de proyectos de inversión a largo plazo",
+    "Capacitación a servidores públicos en obligaciones de procesos de entrega-recepción",
+    "Metodologías para que documentos y formatos cumplan requisitos normativos",
+    "Diagnóstico situacional de legalidad de gestión gubernamental",
+    "Revisión cuantitativa y cualitativa de información con informe de resultados",
   ];
 
   return (
@@ -15,15 +15,16 @@ export default function SecureAccessSection() {
           <div className="w-full md:w-1/2">
             <div className="relative z-10 md:max-w-md">
               <span className="inline-block mb-3 md:mb-4 text-sm text-green-400 font-medium tracking-tight">
-                Experiencia Comprobada
+                Servicios Gubernamentales Específicos
               </span>
               <h2 className="font-heading mb-4 md:mb-6 text-4xl md:text-5xl lg:text-6xl text-white tracking-tight">
-                Soluciones para Gobierno
+                Transición Gubernamental
               </h2>
               <p className="mb-6 md:mb-8 text-sm md:text-base text-white/70">
-                Desde 2016, Global Serv VJ, S.C. ha consolidado su experiencia
-                en gestión gubernamental y proyectos estratégicos, trabajando
-                con gobiernos estatales y municipales en todo México.
+                Hemos enfocado nuestros servicios profesionales en las
+                necesidades de transición de gobiernos estatales y municipales,
+                con amplia experiencia en procedimientos administrativos y marco
+                normativo aplicable a la administración pública.
               </p>
               <ul className="space-y-3">
                 {features.map((feature, index) => (
